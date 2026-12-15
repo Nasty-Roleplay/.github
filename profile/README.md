@@ -42,7 +42,7 @@ Desde la vida cotidiana de un ciudadano hasta las historias de quienes forman pa
 | Información | Detalles |
 | :--- | :--- |
 | Servidor | NASTY ROLEPLAY |
-| Dirección de conexión (IP:puerto) | Consulta la dirección vigente en nuestro [Discord oficial](https://discord.gg/E95tn7wF2h). |
+|| Dirección de conexión (IP:puerto) | `23.26.135.250:26006` | | Consulta la dirección vigente en nuestro [Discord oficial](https://discord.gg/E95tn7wF2h). |
 | Juego | GTA San Andreas Multiplayer (SA-MP) |
 | Modalidad | Roleplay escrito |
 | Idioma | Español |
@@ -53,8 +53,9 @@ Desde la vida cotidiana de un ciudadano hasta las historias de quienes forman pa
 ### Estado del servidor
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Nasty-Roleplay/.github/main/profile/status/status.svg" alt="Estado del servidor, jugadores conectados y hora de consulta" width="720" />
-</div>
+  <p align="center">
+  <img src="https://raw.githubusercontent.com/Nasty-Roleplay/.github/main/profile/status.svg" alt="Estado del servidor NASTY ROLEPLAY" width="100%">
+</p>
 
 El panel muestra el resultado de la última consulta disponible. Si no responde, puede tratarse de una interrupción o de una restricción de las consultas; no implica necesariamente que el servidor esté apagado. Para avisos de mantenimiento y novedades, consulta Discord.
 
