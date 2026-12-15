@@ -1,6 +1,8 @@
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/Nasty-Roleplay/.github/main/profile/assets/banner.svg" alt="NASTY ROLEPLAY — Una ciudad. Infinitas historias." width="100%" />
+ 
+<img src="https://raw.githubusercontent.com/Nasty-Roleplay/.github/main/profile/banner.png" alt="NASTY ROLEPLAY — Una ciudad. Infinitas historias." width="100%">
+
 
 # NASTY ROLEPLAY
 
