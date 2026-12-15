@@ -14,7 +14,7 @@
 
   <a href="https://discord.gg/E95tn7wF2h"><img alt="Discord oficial" src="https://img.shields.io/badge/Discord-%C3%9Anete%20a%20nosotros-5865F2?style=for-the-badge&labelColor=171717&logo=discord&logoColor=white" /></a>
   <a href="#conéctate-a-nasty-roleplay"><img alt="Cómo jugar" src="https://img.shields.io/badge/Jugar-Conexi%C3%B3n-D4AF37?style=for-the-badge&labelColor=171717" /></a>
-  <a href="https://github.com/Nasty-Roleplay/.github/blob/main/profile/normativa/README.md"><img alt="Normativa" src="https://img.shields.io/badge/Normativa-Consultar-D4AF37?style=for-the-badge&labelColor=171717" /></a>
+  <a href="https://github.com/Nasty-Roleplay/documentation/blob/main/normativa/README.md"><img alt="Normativa" src="https://img.shields.io/badge/Normativa-Consultar-D4AF37?style=for-the-badge&labelColor=171717" /></a>
 
   <a href="https://discord.gg/E95tn7wF2h"><img alt="Miembros de Discord (aprox.)" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FE95tn7wF2h%3Fwith_counts%3Dtrue&query=%24.approximate_member_count&label=Discord%20%C2%B7%20miembros&color=5865F2&style=flat-square&logo=discord&logoColor=white&labelColor=171717&cacheSeconds=600" /></a>
   <a href="https://discord.gg/E95tn7wF2h"><img alt="Miembros de Discord en línea (aprox.)" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FE95tn7wF2h%3Fwith_counts%3Dtrue&query=%24.approximate_presence_count&label=En%20l%C3%ADnea&color=2E8B57&style=flat-square&logo=discord&logoColor=white&labelColor=171717&cacheSeconds=600" /></a>
@@ -59,7 +59,7 @@ Desde la vida cotidiana de un ciudadano hasta las historias de quienes forman pa
 3. Añade la dirección pública del servidor a tus favoritos.
 4. Selecciona NASTY ROLEPLAY, conecta y sigue las indicaciones de acceso y registro.
 
-**[Consultar guía completa de conexión en PC](https://github.com/Nasty-Roleplay/.github/blob/main/profile/guias/conexion-pc.md)**
+**[Consultar guía completa de conexión en PC](https://github.com/Nasty-Roleplay/documentation/blob/main/guias/conexion-pc.md)**
 
 ### Jugar desde Android
 
@@ -68,7 +68,7 @@ Desde la vida cotidiana de un ciudadano hasta las historias de quienes forman pa
 3. Añade la IP o el dominio y puerto públicos de NASTY ROLEPLAY en la opción de conexión del cliente.
 4. Conecta, sigue las indicaciones y configura tus controles para una experiencia cómoda.
 
-**[Consultar guía completa de conexión en Android](https://github.com/Nasty-Roleplay/.github/blob/main/profile/guias/conexion-android.md)**
+**[Consultar guía completa de conexión en Android](https://github.com/Nasty-Roleplay/documentation/blob/main/guias/conexion-android.md)**
 
 > Si tienes problemas de conexión, consulta las guías o utiliza los canales de asistencia de nuestra comunidad. No compartas tu contraseña con terceros.
 
@@ -103,14 +103,18 @@ No se trata únicamente de alcanzar una meta dentro del juego, sino de construir
 
 Un punto de partida tanto para quienes se inician en el roleplay como para quienes desean profundizar en el proyecto.
 
+**[Acceder al Centro de Documentación Oficial](https://github.com/Nasty-Roleplay/documentation)**
+
 | Recurso | Contenido |
 | :--- | :--- |
-| [Conexión desde PC](https://github.com/Nasty-Roleplay/.github/blob/main/profile/guias/conexion-pc.md) | Requisitos, cliente, conexión y errores frecuentes. |
-| [Conexión desde Android](https://github.com/Nasty-Roleplay/.github/blob/main/profile/guias/conexion-android.md) | Cliente compatible, instalación, conexión y controles. |
-| [Primeros pasos](https://github.com/Nasty-Roleplay/.github/blob/main/profile/guias/primeros-pasos.md) | Identidad, adaptación a la ciudad y conceptos básicos del rol escrito. |
-| [Preguntas frecuentes](https://github.com/Nasty-Roleplay/.github/blob/main/profile/guias/preguntas-frecuentes.md) | Respuestas a dudas habituales y vías de asistencia. |
-| [Normativa y convivencia](https://github.com/Nasty-Roleplay/.github/blob/main/profile/normativa/README.md) | Acceso a las reglas oficiales y principios generales. |
-| [Historial de actualizaciones](https://github.com/Nasty-Roleplay/.github/blob/main/profile/CHANGELOG.md) | Registro público de cambios anunciados. |
+| [Conexión desde PC](https://github.com/Nasty-Roleplay/documentation/blob/main/guias/conexion-pc.md) | Requisitos, cliente, conexión y errores frecuentes. |
+| [Conexión desde Android](https://github.com/Nasty-Roleplay/documentation/blob/main/guias/conexion-android.md) | Cliente compatible, instalación, conexión y controles. |
+| [Primeros pasos](https://github.com/Nasty-Roleplay/documentation/blob/main/guias/primeros-pasos.md) | Identidad, adaptación a la ciudad y conceptos básicos del rol escrito. |
+| [Comandos y controles](https://github.com/Nasty-Roleplay/documentation/blob/main/guias/comandos.md) | Orientación sobre comandos y controles de juego. |
+| [Sistemas y experiencia de juego](https://github.com/Nasty-Roleplay/documentation/blob/main/sistemas/README.md) | Índice de las áreas de juego y futuras guías. |
+| [Preguntas frecuentes](https://github.com/Nasty-Roleplay/documentation/blob/main/guias/preguntas-frecuentes.md) | Respuestas a dudas habituales y vías de asistencia. |
+| [Normativa y convivencia](https://github.com/Nasty-Roleplay/documentation/blob/main/normativa/README.md) | Acceso a las reglas oficiales y principios generales. |
+| [Historial de actualizaciones](https://github.com/Nasty-Roleplay/documentation/blob/main/CHANGELOG.md) | Registro público de cambios anunciados. |
 
 La documentación se ampliará y actualizará conforme evolucione el servidor. Para indicaciones específicas de trabajos, facciones o sistemas, consulta los canales y guías vigentes de la comunidad.
 
@@ -120,7 +124,7 @@ Queremos preservar un entorno en el que el rol tenga sentido y todas las persona
 
 El marco de convivencia aborda cuestiones como la separación entre IC y OOC, el uso de información externa, la interpretación de acciones, el respeto entre jugadores y el uso responsable de los sistemas del servidor.
 
-**[Consultar información sobre normativa](https://github.com/Nasty-Roleplay/.github/blob/main/profile/normativa/README.md)** · **[Acceder a la normativa vigente en Discord](https://discord.gg/E95tn7wF2h)**
+**[Consultar información sobre normativa](https://github.com/Nasty-Roleplay/documentation/blob/main/normativa/README.md)** · **[Acceder a la normativa vigente en Discord](https://discord.gg/E95tn7wF2h)**
 
 ---
 
@@ -161,7 +165,7 @@ El proyecto no se define por una lista puntual de novedades: su evolución forma
 
 El historial público está destinado a reunir novedades, mejoras de jugabilidad, correcciones, ajustes de equilibrio y cambios relevantes que hayan sido anunciados oficialmente. No se confunde el trabajo interno en desarrollo con las funciones que ya están disponibles para los jugadores.
 
-**[Consultar historial completo de actualizaciones](https://github.com/Nasty-Roleplay/.github/blob/main/profile/CHANGELOG.md)**
+**[Consultar historial completo de actualizaciones](https://github.com/Nasty-Roleplay/documentation/blob/main/CHANGELOG.md)**
 
 Los avisos de mantenimiento, lanzamientos y novedades también se publican en [Discord](https://discord.gg/E95tn7wF2h).
 
