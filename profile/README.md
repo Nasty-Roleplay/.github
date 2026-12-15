@@ -50,16 +50,7 @@ Desde la vida cotidiana de un ciudadano hasta las historias de quienes forman pa
 
 <!-- ADMIN: sustituir la celda de dirección de conexión por la IP o dominio público y puerto REAL. No publicar direcciones internas. -->
 
-### Estado del servidor
 
-<div align="center">
-  <p align="center">
-  <img src="https://raw.githubusercontent.com/Nasty-Roleplay/.github/main/profile/status.svg" alt="Estado del servidor NASTY ROLEPLAY" width="100%">
-</p>
-
-El panel muestra el resultado de la última consulta disponible. Si no responde, puede tratarse de una interrupción o de una restricción de las consultas; no implica necesariamente que el servidor esté apagado. Para avisos de mantenimiento y novedades, consulta Discord.
-
-<!-- ADMIN: activar la automatización incluida en el paquete V3. Hasta entonces el panel dice Por configurar. -->
 
 ### Jugar desde PC
 
