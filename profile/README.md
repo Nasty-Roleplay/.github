@@ -42,7 +42,7 @@ Desde la vida cotidiana de un ciudadano hasta las historias de quienes forman pa
 | Información | Detalles |
 | :--- | :--- |
 | Servidor | NASTY ROLEPLAY |
-|| Dirección de conexión (IP:puerto) | `23.26.135.250:26006` | | Consulta la dirección vigente en nuestro [Discord oficial](https://discord.gg/E95tn7wF2h). |
+| Dirección de conexión (IP:puerto) | `23.26.135.250:26006` |
 | Juego | GTA San Andreas Multiplayer (SA-MP) |
 | Modalidad | Roleplay escrito |
 | Idioma | Español |
