@@ -1,0 +1,117 @@
+name: Estado de NASTY ROLEPLAY
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nasty-public-server-status
+  cancel-in-progress: false
+
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Obtener repositorio publico
+        uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: Consultar SA-MP y generar panel
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import socket
+          import struct
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          HOST, PORT = '23.26.135.250', 26006
+          packet = b'SAMP' + socket.inet_aton(HOST) + struct.pack('<H', PORT) + b'i'
+
+          def parse(data):
+              if len(data) < 28 or data[:11] != packet:
+                  raise ValueError('Respuesta SA-MP no valida')
+              password, players, capacity = struct.unpack_from('<BHH', data, 11)
+              if password not in (0, 1) or not 0 < capacity or players > capacity:
+                  raise ValueError('Contadores no validos')
+              offset = 16
+              for _ in range(3):
+                  length, = struct.unpack_from('<I', data, offset)
+                  offset += 4 + length
+                  if offset > len(data):
+                      raise ValueError('Respuesta incompleta')
+              return players, capacity
+
+          def query():
+              for attempt in range(2):
+                  try:
+                      with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as sock:
+                          sock.settimeout(4)
+                          sock.connect((HOST, PORT))
+                          sock.send(packet)
+                          return parse(sock.recv(65535))
+                  except (OSError, ValueError, struct.error) as error:
+                      print(f'Intento {attempt + 1}: {error}')
+              return None
+
+          def render(result, stamp):
+              if result is None:
+                  status, color = 'SIN RESPUESTA', '#f0b65b'
+                  count, width = '— / —', 0
+                  note = 'Consulta no disponible; no confirma que el servidor esté apagado.'
+              else:
+                  players, capacity = result
+                  status, color = 'ONLINE', '#56d995'
+                  count, width = f'{players} / {capacity}', round(812 * players / capacity)
+                  note = 'Jugadores y capacidad según la respuesta del servidor SA-MP.'
+              return f'''<svg xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280" role="img" aria-label="Estado de NASTY ROLEPLAY: {status}, jugadores {count}">
+            <rect x="1" y="1" width="878" height="278" rx="16" fill="#101216" stroke="#34302a" stroke-width="2"/>
+            <path d="M16 1 H864 Q879 1 879 16 V20 H1 V16 Q1 1 16 1Z" fill="#edc12c"/>
+            <g font-family="Arial, Helvetica, sans-serif">
+              <text x="34" y="65" fill="#f7f7f7" font-size="27" font-weight="bold">NASTY <tspan fill="#edc12c">ROLEPLAY</tspan></text>
+              <text x="35" y="87" fill="#a5a9b1" font-size="13" letter-spacing="1">SA-MP  /  ESTADO DEL SERVIDOR</text>
+              <rect x="650" y="38" width="196" height="36" rx="18" fill="#20252a"/>
+              <circle cx="669" cy="56" r="5" fill="{color}"/>
+              <text x="682" y="61" fill="{color}" font-size="14" font-weight="bold">{status}</text>
+              <path d="M34 105 H846" stroke="#34383f"/>
+              <text x="35" y="131" fill="#a5a9b1" font-size="14">JUGADORES CONECTADOS</text>
+              <text x="34" y="177" fill="#edc12c" font-size="43" font-weight="bold">{count}</text>
+              <text x="846" y="134" text-anchor="end" fill="#a5a9b1" font-size="13">DIRECCIÓN DE CONEXIÓN</text>
+              <text x="846" y="160" text-anchor="end" fill="#f7f7f7" font-size="19" font-weight="bold">{HOST}:{PORT}</text>
+              <rect x="34" y="191" width="812" height="8" rx="4" fill="#30343b"/>
+              <rect x="34" y="191" width="{width}" height="8" rx="4" fill="#edc12c"/>
+              <text x="34" y="222" fill="#a5a9b1" font-size="13">{note}</text>
+              <path d="M34 237 H846" stroke="#34383f"/>
+              <text x="34" y="259" fill="#a5a9b1" font-size="12">Última consulta: {stamp} UTC</text>
+              <text x="846" y="259" text-anchor="end" fill="#edc12c" font-size="12">PC / ANDROID · ROLEPLAY ESCRITO</text>
+            </g>
+          </svg>'''
+
+          if __name__ == '__main__':
+              result = query()
+              stamp = datetime.now(timezone.utc).strftime('%d/%m/%Y %H:%M')
+              path = Path('profile/status.svg')
+              path.parent.mkdir(parents=True, exist_ok=True)
+              path.write_text(render(result, stamp), encoding='utf-8')
+              print('Resultado:', result if result is not None else 'SIN RESPUESTA')
+          PY
+
+      - name: Publicar exclusivamente el panel SVG
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- profile/status.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m 'Actualizar estado público de NASTY ROLEPLAY'
+          git pull --rebase origin main
+          git push origin HEAD:main
