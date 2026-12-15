@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280" role="img" aria-label="Estado de NASTY ROLEPLAY: ONLINE, jugadores 0 / 200">
+  <rect x="1" y="1" width="878" height="278" rx="16" fill="#101216" stroke="#34302a" stroke-width="2"/>
+  <path d="M16 1 H864 Q879 1 879 16 V20 H1 V16 Q1 1 16 1Z" fill="#edc12c"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="34" y="65" fill="#f7f7f7" font-size="27" font-weight="bold">NASTY <tspan fill="#edc12c">ROLEPLAY</tspan></text>
+    <text x="35" y="87" fill="#a5a9b1" font-size="13" letter-spacing="1">SA-MP  /  ESTADO DEL SERVIDOR</text>
+    <rect x="650" y="38" width="196" height="36" rx="18" fill="#20252a"/>
+    <circle cx="669" cy="56" r="5" fill="#56d995"/>
+    <text x="682" y="61" fill="#56d995" font-size="14" font-weight="bold">ONLINE</text>
+    <path d="M34 105 H846" stroke="#34383f"/>
+    <text x="35" y="131" fill="#a5a9b1" font-size="14">JUGADORES CONECTADOS</text>
+    <text x="34" y="177" fill="#edc12c" font-size="43" font-weight="bold">0 / 200</text>
+    <text x="846" y="134" text-anchor="end" fill="#a5a9b1" font-size="13">DIRECCIÓN DE CONEXIÓN</text>
+    <text x="846" y="160" text-anchor="end" fill="#f7f7f7" font-size="19" font-weight="bold">23.26.135.250:26006</text>
+    <rect x="34" y="191" width="812" height="8" rx="4" fill="#30343b"/>
+    <rect x="34" y="191" width="0" height="8" rx="4" fill="#edc12c"/>
+    <text x="34" y="222" fill="#a5a9b1" font-size="13">Jugadores y capacidad según la respuesta del servidor SA-MP.</text>
+    <path d="M34 237 H846" stroke="#34383f"/>
+    <text x="34" y="259" fill="#a5a9b1" font-size="12">Última consulta: 15/12/2026 13:30 UTC</text>
+    <text x="846" y="259" text-anchor="end" fill="#edc12c" font-size="12">PC / ANDROID · ROLEPLAY ESCRITO</text>
+  </g>
+</svg>
